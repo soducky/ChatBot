@@ -1,0 +1,45 @@
+[
+  {
+    "ext": "1234",
+    "deptCode": "D010",
+    "deptName": "IT운영팀",
+    "deptAliases": [ "전산팀", "정보팀", "IT팀" ],
+    "partName": "원무파트",
+    "keywords": [ "수납시스템", "접수시스템" ],
+    "personName": "홍길동",
+    "position": "주임"
+  },
+  {
+    "ext": "1200",
+    "deptCode": "D010",
+    "deptName": "IT운영팀",
+    "deptAliases": [ "전산팀", "정보팀", "IT팀" ],
+    "isRepresentative": true
+  },
+  {
+    "ext": "2345",
+    "deptCode": "D020",
+    "deptName": "원무팀",
+    "personName": "김영희",
+    "position": "사원",
+    "floor": "3",
+    "area": "창구",
+    "seat": "오른쪽",
+    "seatAliases": [ "3번창구", "끝자리" ]
+  },
+  {
+    "ext": "2346",
+    "deptCode": "D020",
+    "deptName": "원무팀",
+    "floor": "3",
+    "area": "창구",
+    "seat": "왼쪽",
+    "seatAliases": [ "1번창구" ]
+  },
+  {
+    "ext": "2300",
+    "deptCode": "D020",
+    "deptName": "원무팀",
+    "isRepresentative": true
+  }
+]
